@@ -13,11 +13,12 @@ This project is suitable for **MTech/PG research, human–computer interaction (
 **Flow of Experiment**
 
 1. Experiment overview & instructions
-2. Red‑light pupil calibration (baseline)
-3. Cognitive tasks presented sequentially (increasing difficulty)
-4. Continuous pupil measurement in the background
-5. Timestamped logs for task events and pupil data
-6. Post‑session visualization of pupil response
+   <img width="1028" height="766" alt="" src="https://github.com/user-attachments/assets/983eba60-d61b-4ecd-a309-9749043293f8" />
+3. Red‑light pupil calibration (baseline)
+4. Cognitive tasks presented sequentially (increasing difficulty)
+5. Continuous pupil measurement in the background
+6. Timestamped logs for task events and pupil data
+7. Post‑session visualization of pupil response
 
 Cognitive tasks and pupilometry are **decoupled** to ensure robustness and clean data logging.
 
@@ -42,6 +43,7 @@ All tasks are presented **sequentially by level**. Each level includes:
 | 3‑Back | Match letter from three steps back    | ~45 sec        |
 
 **Total:** ~3 minutes
+<img width="1028" height="766" alt="image" src="https://github.com/user-attachments/assets/3e8b1ed2-1c78-4aa6-b96c-c6f38154a0c9" />
 
 ---
 
@@ -53,6 +55,7 @@ All tasks are presented **sequentially by level**. Each level includes:
 | High  | Two‑digit arithmetic | ~40 sec        |
 
 **Total:** ~1.5 minutes
+<img width="1028" height="766" alt="image" src="https://github.com/user-attachments/assets/5df57d29-2950-4d3e-a23a-773f2c73e335" />
 
 ---
 
@@ -64,6 +67,7 @@ All tasks are presented **sequentially by level**. Each level includes:
 | Incongruent | Word conflicts with ink color | ~45 sec        |
 
 **Total:** ~1.5 minutes
+<img width="1028" height="766" alt="image" src="https://github.com/user-attachments/assets/5b6c3443-133e-40cc-82d5-dd5d7f734606" />
 
 ---
 
@@ -75,6 +79,7 @@ All tasks are presented **sequentially by level**. Each level includes:
 | Backward | Recall digits in reverse order | ~40 sec        |
 
 **Total:** ~1.5 minutes
+<img width="1028" height="766" alt="image" src="https://github.com/user-attachments/assets/c5295c34-cc51-4dd9-86e5-3ca0e6fdcc9f" />
 
 ---
 
@@ -213,12 +218,16 @@ These logs can be merged offline for:
 
 ---
 
-## License
+## Author
 
-For academic and research use only.
+**Preeti Dudi**
+
+M.Tech – Automation & Robotics
+
+Focus Areas: Computer Vision, Robotics, Image Analysis
 
 ---
 
-## Author
+## License
 
-Developed as a cognitive load and pupilometry research project using Python.
+For academic and research use only.
